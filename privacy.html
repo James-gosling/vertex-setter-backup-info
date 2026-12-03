@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidad — VERTEX Setter Backup</title>
+  <meta name="description" content="Política de privacidad oficial de VERTEX Setter Backup (Vertix Labs): permiso drive.file, cifrado previo, retención, revocación y cumplimiento Limited Use.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-org">Vertix Labs</span>
+        <span class="brand-app">VERTEX Setter Backup</span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="privacy.html" aria-current="page">Privacidad</a></li>
+          <li><a href="terms.html">Términos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal" class="main-content">
+    <article class="card">
+      <h1>Política de Privacidad — VERTEX Setter Backup</h1>
+      <p class="meta-line">Responsable operativo: <strong>Vertix Labs</strong> · Última actualización: 2 de diciembre de 2026</p>
+
+      <p>
+        Esta Política de Privacidad describe cómo la aplicación privada <strong>VERTEX Setter Backup</strong>, operada por <strong>Vertix Labs</strong>, accede, procesa, almacena y protege los datos vinculados a la cuenta de Google autorizada por su propio operador.
+      </p>
+
+      <h2>1. Alcance y uso de la aplicación</h2>
+      <p>
+        VERTEX Setter Backup es una herramienta operativa interna utilizada exclusivamente para resguardar copias de seguridad privadas y cifradas del entorno del operador hacia su propia cuenta de Google Drive. No se ofrece al público general ni procesa archivos personales o de terceros ajenos a los respaldos generados por el propio operador.
+      </p>
+
+      <h2>2. Permisos de Google API solicitados</h2>
+      <p>
+        La aplicación solicita únicamente el permiso restringido:
+      </p>
+      <ul>
+        <li><code>https://www.googleapis.com/auth/drive.file</code> — Permite crear, leer, verificar y eliminar exclusivamente los archivos y carpetas de respaldo generados por esta aplicación dentro del Google Drive del operador autorizado.</li>
+      </ul>
+      <p>
+        La aplicación <strong>no solicita acceso amplio de lectura o escritura</strong> sobre el resto de Google Drive, Gmail, Contactos ni otros servicios de Google.
+      </p>
+
+      <h2>3. Tratamiento de datos y cifrado</h2>
+      <ul>
+        <li><strong>Cifrado antes de la transferencia:</strong> Cada respaldo se comprime y cifra localmente de forma asimétrica antes de transmitirse mediante HTTPS hacia Google Drive.</li>
+        <li><strong>Verificación de integridad:</strong> Junto con el archivo cifrado se almacenan metadatos técnicos no secretos (manifiesto, suma SHA-256 y firma digital de integridad) para comprobar bit a bit la integridad remota tras la carga y antes de cualquier restauración.</li>
+        <li><strong>Credenciales locales:</strong> Los tokens OAuth generados durante la autorización del operador permanecen almacenados localmente bajo permisos restrictivos de solo propietario y se emplean únicamente para autenticar las transferencias y verificaciones de respaldo.</li>
+        <li><strong>Cero cookies ni telemetría web:</strong> Este sitio informativo es completamente estático; no instala cookies, no recopila direcciones IP con fines analíticos ni envía datos a servicios publicitarios o de seguimiento.</li>
+      </ul>
+
+      <h2>4. Compartición y transferencia de datos</h2>
+      <p>
+        Vertix Labs <strong>no vende, alquila, cede ni comparte</strong> los datos de Google Drive ni los respaldos almacenados con terceros, anunciantes, intermediarios de datos ni modelos externos de inteligencia artificial. La información transita únicamente entre el entorno controlado del operador y la infraestructura oficial de Google Drive.
+      </p>
+
+      <h2>5. Cumplimiento de Google API Services User Data Policy (Limited Use)</h2>
+      <p>
+        El uso y la transferencia a cualquier otra aplicación de la información recibida desde las API de Google se ajustan a la <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener noreferrer">Google API Services User Data Policy</a>, incluidos los requisitos de <strong>Limited Use</strong>: los datos se utilizan estrictamente para ejecutar y verificar respaldos cifrados solicitados por el operador.
+      </p>
+
+      <h2>6. Retención y eliminación de archivos</h2>
+      <ul>
+        <li><strong>Retención rotativa automática:</strong> El sistema conserva un mínimo de tres conjuntos de respaldo automatizados recientes y exitosos antes de depurar versiones automáticas anteriores, sin eliminar respaldos cuando una transferencia falla.</li>
+        <li><strong>Control directo del usuario:</strong> El operador puede inspeccionar, descargar o eliminar manualmente cualquiera de los archivos creados por la aplicación directamente desde su Google Drive en cualquier momento.</li>
+      </ul>
+
+      <h2>7. Revocación de acceso</h2>
+      <p>
+        El operador puede revocar en cualquier momento la autorización concedida a VERTEX Setter Backup siguiendo estos pasos:
+      </p>
+      <ol>
+        <li>Acceder a <a href="https://myaccount.google.com/permissions" rel="noopener noreferrer">https://myaccount.google.com/permissions</a> con la cuenta autorizada.</li>
+        <li>Seleccionar <strong>VERTEX Setter Backup</strong> en la lista de aplicaciones con acceso de terceros.</li>
+        <li>Pulsar <strong>Eliminar todos los accesos</strong> (Revoke access) y eliminar el archivo de token local en caso de baja definitiva.</li>
+      </ol>
+
+      <h2>8. Contacto y actualizaciones</h2>
+      <p>
+        Para consultas relacionadas con esta política o incidencias de acceso OAuth, utiliza el correo de soporte configurado en la pantalla de consentimiento OAuth de Vertix Labs o abre un aviso en el <a href="https://github.com/James-gosling/vertex-setter-backup-info" rel="noopener noreferrer">repositorio informativo oficial</a>. Cualquier modificación futura se publicará directamente en esta página indicando su fecha de actualización.
+      </p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Vertix Labs — VERTEX Setter Backup</span>
+      <ul class="footer-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="terms.html">Términos de Uso</a></li>
+        <li><a href="https://github.com/James-gosling/vertex-setter-backup-info" rel="noopener noreferrer">Repositorio informativo</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

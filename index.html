@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VERTEX Setter Backup — Vertix Labs</title>
+  <meta name="description" content="Información oficial de VERTEX Setter Backup (Vertix Labs): herramienta privada de respaldo cifrado en Google Drive mediante permiso mínimo drive.file.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-org">Vertix Labs</span>
+        <span class="brand-app">VERTEX Setter Backup</span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Inicio</a></li>
+          <li><a href="privacy.html">Privacidad</a></li>
+          <li><a href="terms.html">Términos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal" class="main-content">
+    <article class="card">
+      <h1>VERTEX Setter Backup</h1>
+      <p class="lead">
+        Utilidad operativa privada de <strong>Vertix Labs</strong> destinada exclusivamente a transferir y verificar respaldos cifrados del entorno interno VÉRTEX Setter hacia una cuenta de Google Drive autorizada por su propio operador.
+      </p>
+
+      <dl class="summary-grid">
+        <div class="summary-item">
+          <dt>Alcance OAuth</dt>
+          <dd>Únicamente <code>https://www.googleapis.com/auth/drive.file</code> (principio de mínimo privilegio).</dd>
+        </div>
+        <div class="summary-item">
+          <dt>Cifrado previo</dt>
+          <dd>Todos los paquetes se comprimen, cifran asimétricamente y firman antes de salir hacia Google Drive.</dd>
+        </div>
+        <div class="summary-item">
+          <dt>Modelo de uso</dt>
+          <dd>Herramienta interna privada; no es un servicio público para terceros ni comercializa datos.</dd>
+        </div>
+      </dl>
+
+      <h2>Finalidad técnica y operativa</h2>
+      <p>
+        <strong>VERTEX Setter Backup</strong> opera como cliente automatizado de respaldo off-host mediante <a href="https://rclone.org/" rel="noopener noreferrer">rclone</a> con un identificador OAuth dedicado. Su única función es almacenar copias de seguridad cifradas fuera del servidor de origen, verificar su integridad bit a bit mediante sumas de verificación y aplicar una política de retención rotativa.
+      </p>
+
+      <h2>Controles de privacidad y seguridad</h2>
+      <ul>
+        <li><strong>Acceso acotado a archivos propios:</strong> El permiso <code>drive.file</code> restringe el acceso exclusivamente a los archivos y carpetas creados o abiertos por esta misma aplicación; la aplicación no puede leer, listar ni modificar el resto del contenido de Google Drive del usuario.</li>
+        <li><strong>Cero exposición en claro:</strong> El almacenamiento remoto recibe únicamente archivos empaquetados y cifrados junto con sus metadatos de integridad y firmas de verificación; las llaves privadas de recuperación permanecen bajo custodia offline del operador.</li>
+        <li><strong>Sitio informativo estático:</strong> Estas páginas informativas no utilizan cookies propias, analítica de terceros, rastreadores ni formularios de captura de datos.</li>
+      </ul>
+
+      <h2>Documentación legal y control de acceso</h2>
+      <p>
+        Puedes consultar en detalle el tratamiento de datos, retención y procedimiento de revocación en la <a href="privacy.html">Política de Privacidad</a> y en los <a href="terms.html">Términos de Uso</a>. El operador puede revocar el acceso en cualquier momento desde la consola de <a href="https://myaccount.google.com/permissions" rel="noopener noreferrer">Permisos de cuenta de Google</a>.
+      </p>
+
+      <div class="callout">
+        <p>
+          <strong>Cumplimiento de Google API Services:</strong> El uso de la información recibida de las API de Google por parte de VERTEX Setter Backup cumple íntegramente con la <em>Google API Services User Data Policy</em>, incluidos los requisitos de <em>Limited Use</em>.
+        </p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Vertix Labs — VERTEX Setter Backup</span>
+      <ul class="footer-links">
+        <li><a href="privacy.html">Política de Privacidad</a></li>
+        <li><a href="terms.html">Términos de Uso</a></li>
+        <li><a href="https://github.com/James-gosling/vertex-setter-backup-info" rel="noopener noreferrer">Repositorio informativo</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

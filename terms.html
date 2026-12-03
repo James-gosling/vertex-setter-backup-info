@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Términos de Uso — VERTEX Setter Backup</title>
+  <meta name="description" content="Condiciones de uso de VERTEX Setter Backup (Vertix Labs): uso privado autorizado, custodia de llaves, retención y revocación.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-org">Vertix Labs</span>
+        <span class="brand-app">VERTEX Setter Backup</span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="privacy.html">Privacidad</a></li>
+          <li><a href="terms.html" aria-current="page">Términos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal" class="main-content">
+    <article class="card">
+      <h1>Términos de Uso — VERTEX Setter Backup</h1>
+      <p class="meta-line">Operador: <strong>Vertix Labs</strong> · Última actualización: 2 de diciembre de 2026</p>
+
+      <p>
+        Los presentes Términos de Uso regulan la utilización de <strong>VERTEX Setter Backup</strong>, una utilidad técnica privada mantenida por <strong>Vertix Labs</strong> para la custodia cifrada de respaldos operativos en Google Drive.
+      </p>
+
+      <h2>1. Objeto y uso autorizado</h2>
+      <p>
+        La aplicación está destinada exclusivamente a operadores autorizados por Vertix Labs para almacenar, verificar y restaurar copias de seguridad cifradas en una cuenta de Google Drive propia mediante el alcance <code>drive.file</code>. No constituye un servicio comercial abierto al público ni autoriza el almacenamiento de contenido ilícito o ajeno a la operación de respaldo.
+      </p>
+
+      <h2>2. Responsabilidades del operador</h2>
+      <ul>
+        <li><strong>Custodia de llaves de recuperación:</strong> El cifrado de los paquetes se realiza antes de su carga. La conservación segura e independiente de las llaves privadas de descifrado es responsabilidad exclusiva del operador; sin dichas llaves no es posible recuperar el contenido de los respaldos.</li>
+        <li><strong>Verificación periódica:</strong> El operador es responsable de revisar las alertas de estado, la cuota disponible en Google Drive y las pruebas periódicas de restauración.</li>
+        <li><strong>Resguardo de credenciales OAuth:</strong> Las configuraciones locales que contienen tokens de autorización deben mantenerse protegidas con permisos restrictivos de sistema.</li>
+      </ul>
+
+      <h2>3. Propiedad de los respaldos y eliminación</h2>
+      <p>
+        Todos los archivos cifrados depositados en Google Drive pertenecen íntegramente al titular de la cuenta autorizada. La aplicación solo gestiona la rotación automática sobre su carpeta dedicada de respaldos y nunca altera archivos ajenos a ella.
+      </p>
+
+      <h2>4. Disponibilidad y limitación de garantía</h2>
+      <p>
+        Al tratarse de una herramienta operativa interna dependiente de la conectividad de red y de los límites y disponibilidad de Google Drive API, VERTEX Setter Backup se opera <em>tal cual</em> ("as is"), sin garantías implícitas de disponibilidad continua ininterrumpida fuera de los controles configurados por el propio operador.
+      </p>
+
+      <h2>5. Terminación y revocación</h2>
+      <p>
+        El acceso puede suspenderse o revocarse de forma inmediata en cualquier momento desde <a href="https://myaccount.google.com/permissions" rel="noopener noreferrer">Permisos de cuenta de Google</a>, deshabilitando el cliente OAuth o eliminando la configuración local de credenciales.
+      </p>
+
+      <h2>6. Relación con la Política de Privacidad</h2>
+      <p>
+        El tratamiento de datos aplicable a esta herramienta se rige adicionalmente por la <a href="privacy.html">Política de Privacidad</a>. Las actualizaciones a estas condiciones se reflejarán en esta misma ruta pública.
+      </p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Vertix Labs — VERTEX Setter Backup</span>
+      <ul class="footer-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="privacy.html">Política de Privacidad</a></li>
+        <li><a href="https://github.com/James-gosling/vertex-setter-backup-info" rel="noopener noreferrer">Repositorio informativo</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
